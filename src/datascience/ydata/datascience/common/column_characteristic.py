@@ -16,6 +16,10 @@ class ColumnCharacteristic(StringEnum):
     COUNTRY = "country"
     ZIPCODE = "zipcode"
     ADDRESS = "address"
+    SSN = "ssn"  # social security / social insurance numbers (US SSN, French NIR, UK NINO, Dutch BSN, ...)
+    NATIONAL_ID = "national_id"  # national identity numbers (Spanish DNI/NIE, Italian codice fiscale, ID cards)
+    PASSPORT = "passport"
+    DRIVER_LICENSE = "driver_license"
     PII = 'PII'
     # Generic characteristic grouping Country, Address, etc.
     LOCATION = 'location'
