@@ -71,8 +71,9 @@ class AnonymizerType(Enum):
     if isinstance(name, str):
       if name.upper() in AnonymizerType._member_names_:
         return AnonymizerType[name.upper()]
-      else:
-        return None
+      return None
 
     if isinstance(name, int):
       return AnonymizerType(name)
+
+    return None
